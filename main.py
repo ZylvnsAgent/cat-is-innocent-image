@@ -193,6 +193,10 @@ def build():
     d.ellipse([196, 716, 540, 762], fill=PUDDLE)
     d.ellipse([520, 700, 800, 748], fill=PUDDLE)
     d.ellipse([806, 724, 940, 756], fill=PUDDLE)
+    # splash rings where the water landed
+    for sx, sy, sr in ((300, 738, 34), (660, 722, 28), (866, 738, 24)):
+        d.ellipse([sx - sr, sy - sr // 3, sx + sr, sy + sr // 3],
+                  outline=(255, 255, 255), width=3)
 
     draw_tank(d)
     draw_cat(d)
